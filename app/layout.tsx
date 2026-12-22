@@ -34,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header className="site-header">
           <Link href="/" className="wordmark">{site.name}</Link>
           <nav aria-label="Main">
+            <Link href="/hid">HiD</Link>
             <Link href="/essays">Essays</Link>
             <Link href="/notes">Notes</Link>
             <Link href="/philosophy">Philosophy</Link>

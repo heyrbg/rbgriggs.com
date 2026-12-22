@@ -1,0 +1,62 @@
+.heading {
+  padding-block: var(--space);
+  border-bottom: 1px solid var(--teal);
+}
+.heading svg { flex: none; width: 1.32em; color: var(--plum); }
+.heading h1 {
+  display: flex;
+  align-items: center;
+  gap: .32em;
+  font-size: clamp(3rem, 6.2vw, 5.75rem);
+  font-weight: 450;
+  letter-spacing: -.045em;
+  margin: 1.5rem 0 .7rem;
+  line-height: 1.04;
+}
+.heading h1 span { padding-top: .13em; }
+.heading h1 em { font-weight: 400; }
+.heading p { font-size: clamp(1.22rem, 1.8vw, 1.55rem); color: var(--secondary); text-wrap: balance; }
+.body {
+  display: grid;
+  align-items: start;
+  grid-template-columns: 27% minmax(0, 1fr);
+  gap: 9%;
+  padding-block: 3.25rem;
+}
+.index {
+  position: sticky;
+  top: 2rem;
+  scroll-margin-top: 2rem;
+  display: grid;
+  gap: 1.1rem;
+  font: .97rem/1.45 var(--sans);
+}
+.index a { display: grid; grid-template-columns: 2.25rem 1fr; color: var(--secondary); }
+.index span { color: var(--teal); font-size: .8rem; padding-top: .15rem; }
+.entry { scroll-margin-top: 2rem; }
+.entry + .entry { border-top: 1px solid var(--rule); margin-top: 2.6rem; padding-top: 2.6rem; }
+.entry h2 { margin: .9rem 0 .75rem; text-wrap: balance; }
+.entry:target h2, .index a:hover { color: var(--plum); }
+.entry p { color: var(--secondary); font-size: 1.25rem; line-height: 1.55; }
+.meta, .related, .back {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .4rem 1rem;
+  color: var(--muted);
+  font: .88rem/1.5 var(--sans);
+}
+.meta { justify-content: space-between; }
+.meta a, .related a { color: var(--teal); font-weight: 550; }
+.related { margin-top: 1.25rem; }
+.back { display: none; }
+@media (max-height: 35rem), (max-width: 48rem) {
+  .index { position: static; }
+  .back { display: inline-block; margin-top: 1rem; }
+}
+@media (max-width: 48rem) {
+  .body { display: block; padding-block: 2rem; }
+  .index { gap: .7rem; border-bottom: 1px solid var(--rule); margin-bottom: 2rem; padding-bottom: 2rem; }
+  .heading h1 { font-size: clamp(2.25rem, 12vw, 4rem); }
+  .related { display: grid; }
+}
